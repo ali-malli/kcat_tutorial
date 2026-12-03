@@ -1,0 +1,27 @@
+name: mimb-kcat
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - pillow
+  - scikit-learn
+  - rdkit
+  - tqdm
+  - ipywidgets
+  - jupyterlab
+  - ipykernel
+  - mmseqs2
+  - pip:
+      - torch>=2.6,<3
+      - transformers>=4.48,<5
+      - sentencepiece
+      - safetensors
+      - accelerate
+      - protobuf
