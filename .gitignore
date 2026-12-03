@@ -1,0 +1,29 @@
+# macOS files
+.DS_Store
+__MACOSX/
+._*
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# MMseqs2 intermediate files
+mmseqs_tmp/
+proteins.fasta
+clusters_all_seqs.fasta
+clusters_rep_seq.fasta
+
+# Large files distributed through GitHub Releases
+X.npy
+models/extratrees.pkl
+*.tiff
+
+# Old figure exports
+*.png
+
+# Local environments
+.env
+.venv/
